@@ -24,7 +24,7 @@ pipeline {
         }
         stage('Notify') {
             steps {
-                echo 'SUCCESS: Jenkins CI Pipeline Completed!'
+                echo 'SUCCESS: GitHub Webhook Triggered Jenkins Pipeline!'
             }
         }
     }
